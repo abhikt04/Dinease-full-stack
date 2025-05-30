@@ -1,0 +1,133 @@
+/* Navbar Container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: #ffffff; /* Light Blue */
+    position: relative;
+    z-index: 1000;
+}
+
+/* Logo */
+.nav-logo img {
+    width: 100px;
+}
+
+/* Navigation Menu */
+.nav-menu {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-menu li a.active {
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Icons Section */
+.nav-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-icon {
+    width: 30px;
+    cursor: pointer;
+}
+
+/* Dropdown Menu Icon */
+.nav-dropdown {
+    display: none;
+    width: 30px;
+    cursor: pointer;
+}
+
+.nav-icons img {
+    width: 50px;
+    height: 50px;
+}
+
+/* Responsive Styles */
+@media (max-width: 800px) {
+    .nav-dropdown {
+        display: block;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 10px 0;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        margin-top: 50px;
+        
+        /* Transition effect */
+        opacity: 0;
+        transform: translateY(-10px);
+        visibility: hidden;
+        transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+    }
+
+    .nav-menu.nav-menu-visible {
+        display: flex !important;
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+    }
+
+    /* Show nav-icons on mobile as well */
+    .nav-icons {
+        display: flex; /* Ensure nav icons show */
+        gap: 15px;
+    }
+
+    .navc {
+        display: flex !important;
+        gap: 15px;
+    }
+
+    .navc img {
+        width: 60px; /* Increase size */
+        height: 60px; /* Increase size */
+    }
+}
+
+@media (max-width: 500px) {
+    .navbar {
+        padding: 8px 0px;
+        gap: 0;
+    }
+    .nav-logo {
+        transform: scale(0.8);
+    }
+    .nav-menu {
+        height: auto;
+        top: 50px;
+    }
+    .nav-icons {
+        transform: scale(0.9);
+    }
+}
+
+/* Hide .navc for large screens */
+@media (min-width: 801px) {
+    .navc {
+        display: none !important;
+    }
+}

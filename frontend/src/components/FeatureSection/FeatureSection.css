@@ -1,0 +1,69 @@
+/* Feature Section */
+.feature-container {
+    background: white;
+    position: relative;
+    z-index: 1;
+    padding: 40px 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-60px);
+}
+
+/* Feature Card */
+.feature-card {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    max-width: 400px;
+    gap: 15px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    width: 70px;
+    height: 70px;
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.feature-text {
+    font-size: 1rem;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .feature-container {
+        flex-direction: column;
+        align-items: center;
+        width: 95%;
+        transform: translateY(-30px);
+    }
+}
+
+@media (max-width: 550px) {
+    .feature-container {
+        transform: translateY(-10px);
+    }
+}

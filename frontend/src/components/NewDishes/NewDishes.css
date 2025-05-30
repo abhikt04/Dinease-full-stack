@@ -1,0 +1,218 @@
+
+/* Wrapper to contain both sections */
+.new-dishes-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Regular Menu Section */
+.regular-menu-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background-color: #fff;
+    margin-bottom: 20px; /* Spacing from dishes */
+}
+
+.regular-menu-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.regular-menu-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+}
+
+.highlight {
+    color: #E08C30; /* Orange color */
+    font-weight: bold;
+}
+
+.regular-menu-description {
+    font-size: 14px;
+    color: gray;
+    margin-top: 5px;
+}
+
+.see-all-button {
+    background-color: #E08C30; /* Orange button */
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.see-all-button:hover {
+    background-color: #d87a26;
+}
+
+/* Existing New Dishes Styling */
+.new-dishes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px 10px;
+    justify-content: center;
+}
+
+/* Other styles remain unchanged from your original CSS */
+
+
+/* Main Container - Grid Layout */
+.new-dishes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: 50px 10px; /* 🔹 15px row gap, 10px column gap */
+    justify-content: center;
+    padding: 20px;
+    max-width: 1100px; /* Prevents content from stretching too wide */
+    margin: 0 auto;
+}
+
+
+/* Individual Card */
+.new-dish-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card Wrapper */
+.new-dish-container {
+    width: 300px;  /* 🔹 Fixed width */
+    height: 250px; /* 🔹 Fixed height */
+    background-color: #E6F7FF; /* Blue Background */
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 15px;
+    position: relative;
+}
+
+/* Position Image at Top Right */
+.new-dish-img-wrapper {
+    width: 150px; /* 🔹 Increased size */
+    height: 150px;
+    position: absolute;
+    top: -40px;  /* 🔹 Adjusted position */
+    right: -40px;
+    border: 3px dashed #E08C30;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: transparent;
+    padding: 3px;
+}
+
+.new-dish-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Content Styling */
+.new-dish-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 23px;
+    gap: 6px; /* 🔹 Reduced space */
+    padding-top: 10px; /* 🔹 Added spacing */
+}
+
+/* Text Styling */
+.new-dish-title {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+.new-dish-category {
+    font-weight: bold;
+    color: #E08C30;
+    font-size: 23px;
+}
+
+.new-dish-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.new-dish-stars {
+    width: 18px;
+    height: 18px;
+}
+
+/* Price & Buy Button */
+.new-dish-action {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.new-dish-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+.new-dish-buy {
+    background-color: #E08C30;
+    color: white;
+    padding: 7px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.new-dish-buy:hover {
+    background-color: #d87a26;
+}
+
+/* 🔹 RESPONSIVE DESIGN 🔹 */
+@media (max-width: 1024px) {
+    .new-dishes-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns for tablets */
+    }
+    .new-dish-container {
+        width: 300px; /* 🔹 Fixed */
+        height: 300px; /* 🔹 Fixed */
+    }
+}
+
+@media (max-width: 768px) {
+    .new-dishes-container {
+        grid-template-columns: repeat(1, 1fr); /* 1 column for mobile */
+    }
+    .new-dish-container {
+        width: 100%;
+        height: auto;
+    }
+    .new-dish-buy {
+        margin-top: 15px;
+        padding: 7px 10px;
+        border: none;
+        border-radius: 5px;
+        font-size: 10px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+}

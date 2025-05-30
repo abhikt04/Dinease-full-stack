@@ -1,0 +1,57 @@
+.offers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; /* Space between images */
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 20px auto;
+}
+
+.offers1 {
+    width: 40%;
+    height: 450px;
+    display: flex;
+    object-fit: cover;
+}
+
+.offer1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures image fits without distortion */
+    border-radius: 8px;
+}
+
+.offer23 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 60%;
+    height: 100%;
+}
+
+.offer2, .offer3 {
+    width: 100%;
+    height: 50%;
+    object-fit: cover; /* Makes sure images fill their containers */
+    border-radius: 8px;
+}
+
+/* 🔥 Responsive Design */
+@media (max-width: 768px) {
+    .offers {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .offers1, .offer23 {
+        width: 90%;
+        height: auto;
+    }
+
+    .offer2, .offer3 {
+        height: auto;
+    }
+}
